@@ -1,0 +1,10 @@
+log:
+  level: info
+  format: pretty
+
+db:
+  name:
+  host:
+  port:
+  username:
+  password:
